@@ -9,77 +9,20 @@
     "inbound_tokyo_depart_target_after": "17:00",
     "inbound_tokyo_depart_flex_after": "16:00"
   },
-  "updated_at_kst": "2026-12-02 01:40:46 KST",
+  "updated_at_kst": "2026-12-03 01:51:29 KST",
   "data_source": "serpapi",
   "serpapi_quota": {
     "plan_name": "Free Plan",
     "monthly_limit": 250,
-    "this_month_usage": 65,
-    "remaining_credits": 185,
+    "this_month_usage": 71,
+    "remaining_credits": 179,
     "credits_per_refresh": 6,
-    "remaining_free_refreshes": 30,
-    "remaining_midnight_runs_this_month": 20,
+    "remaining_free_refreshes": 29,
+    "remaining_midnight_runs_this_month": 19,
     "extra_manual_refreshes_safe": 10,
     "plan_renewal_date": "2026-12-22"
   },
   "round_trips": [
-    {
-      "id": "rt-ZE609-0700",
-      "airline": "이스타항공",
-      "airline_code": "ZE",
-      "is_lcc": true,
-      "flight_no": "ZE609",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "07:00",
-      "out_arrive": "10:00",
-      "out_duration": "3시간 0분",
-      "out_duration_min": 180,
-      "in_depart": "17:30",
-      "in_arrive": "20:20",
-      "in_duration": "2시간 50분",
-      "in_time_estimated": true,
-      "price": 435600,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-ZE605-0715",
-      "airline": "이스타항공",
-      "airline_code": "ZE",
-      "is_lcc": true,
-      "flight_no": "ZE605",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "07:15",
-      "out_arrive": "10:10",
-      "out_duration": "2시간 55분",
-      "out_duration_min": 175,
-      "in_depart": "17:30",
-      "in_arrive": "20:20",
-      "in_duration": "2시간 50분",
-      "in_time_estimated": true,
-      "price": 435600,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-ZE601-0840",
-      "airline": "이스타항공",
-      "airline_code": "ZE",
-      "is_lcc": true,
-      "flight_no": "ZE601",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "08:40",
-      "out_arrive": "10:55",
-      "out_duration": "2시간 15분",
-      "out_duration_min": 135,
-      "in_depart": "17:30",
-      "in_arrive": "20:20",
-      "in_duration": "2시간 50분",
-      "in_time_estimated": true,
-      "price": 445300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
     {
       "id": "rt-BX223-0735",
       "airline": "에어부산",
@@ -96,7 +39,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 498690,
+      "price": 497422,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -115,7 +58,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 515290,
+      "price": 513922,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -134,7 +77,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 524790,
+      "price": 523122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -153,7 +96,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 524790,
+      "price": 523122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -172,7 +115,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 524790,
+      "price": 523122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -191,7 +134,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 524790,
+      "price": 523122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -210,7 +153,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 524790,
+      "price": 523122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -229,7 +172,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 524790,
+      "price": 523122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -248,7 +191,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 533290,
+      "price": 531922,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -267,7 +210,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 542590,
+      "price": 541322,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -286,7 +229,7 @@
       "in_arrive": "21:45",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 547390,
+      "price": 546122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -305,7 +248,7 @@
       "in_arrive": "21:45",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 547390,
+      "price": 546122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -324,7 +267,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 566390,
+      "price": 565122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -343,7 +286,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 596390,
+      "price": 595122,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -362,7 +305,7 @@
       "in_arrive": "21:30",
       "in_duration": "2시간 30분",
       "in_time_estimated": true,
-      "price": 604400,
+      "price": 604200,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -381,7 +324,64 @@
       "in_arrive": "21:30",
       "in_duration": "2시간 30분",
       "in_time_estimated": true,
-      "price": 634400,
+      "price": 634200,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-ZE609-0700",
+      "airline": "이스타항공",
+      "airline_code": "ZE",
+      "is_lcc": true,
+      "flight_no": "ZE609",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "07:00",
+      "out_arrive": "10:00",
+      "out_duration": "3시간 0분",
+      "out_duration_min": 180,
+      "in_depart": "17:30",
+      "in_arrive": "20:20",
+      "in_duration": "2시간 50분",
+      "in_time_estimated": true,
+      "price": null,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-ZE605-0715",
+      "airline": "이스타항공",
+      "airline_code": "ZE",
+      "is_lcc": true,
+      "flight_no": "ZE605",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "07:15",
+      "out_arrive": "10:10",
+      "out_duration": "2시간 55분",
+      "out_duration_min": 175,
+      "in_depart": "17:30",
+      "in_arrive": "20:20",
+      "in_duration": "2시간 50분",
+      "in_time_estimated": true,
+      "price": null,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-ZE601-0840",
+      "airline": "이스타항공",
+      "airline_code": "ZE",
+      "is_lcc": true,
+      "flight_no": "ZE601",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "08:40",
+      "out_arrive": "10:55",
+      "out_duration": "2시간 15분",
+      "out_duration_min": 135,
+      "in_depart": "17:30",
+      "in_arrive": "20:20",
+      "in_duration": "2시간 50분",
+      "in_time_estimated": true,
+      "price": null,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -400,7 +400,7 @@
       "in_arrive": "22:20",
       "in_duration": "2시간 15분",
       "in_time_estimated": true,
-      "price": 573800,
+      "price": 573400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -419,7 +419,7 @@
       "in_arrive": "22:05",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 637600,
+      "price": 659400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -438,7 +438,7 @@
       "in_arrive": "22:05",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 675600,
+      "price": 699400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -457,56 +457,11 @@
       "in_arrive": "21:15",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 741300,
+      "price": 740300,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     }
   ],
   "one_way_outbound": [
-    {
-      "id": "ow-out-ZE609-0700",
-      "airline": "이스타항공",
-      "airline_code": "ZE",
-      "is_lcc": true,
-      "flight_no": "ZE609",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "07:00",
-      "arrive": "10:00",
-      "duration": "3시간 0분",
-      "duration_min": 180,
-      "price": 195101,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-ZE605-0715",
-      "airline": "이스타항공",
-      "airline_code": "ZE",
-      "is_lcc": true,
-      "flight_no": "ZE605",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "07:15",
-      "arrive": "10:10",
-      "duration": "2시간 55분",
-      "duration_min": 175,
-      "price": 195101,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-ZE601-0840",
-      "airline": "이스타항공",
-      "airline_code": "ZE",
-      "is_lcc": true,
-      "flight_no": "ZE601",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "08:40",
-      "arrive": "10:55",
-      "duration": "2시간 15분",
-      "duration_min": 135,
-      "price": 205231,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
     {
       "id": "ow-out-BX223-0735",
       "airline": "에어부산",
@@ -534,7 +489,7 @@
       "arrive": "09:55",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 246500,
+      "price": 246400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -549,7 +504,7 @@
       "arrive": "09:40",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256000,
+      "price": 255600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -564,7 +519,7 @@
       "arrive": "10:35",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256000,
+      "price": 255600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -579,7 +534,7 @@
       "arrive": "10:50",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256000,
+      "price": 255600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -594,7 +549,7 @@
       "arrive": "11:05",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 256000,
+      "price": 255600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -609,7 +564,7 @@
       "arrive": "12:15",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256000,
+      "price": 255600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -624,7 +579,7 @@
       "arrive": "12:50",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256000,
+      "price": 255600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -639,7 +594,7 @@
       "arrive": "10:45",
       "duration": "2시간 40분",
       "duration_min": 160,
-      "price": 264500,
+      "price": 264400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -748,6 +703,51 @@
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
+      "id": "ow-out-ZE609-0700",
+      "airline": "이스타항공",
+      "airline_code": "ZE",
+      "is_lcc": true,
+      "flight_no": "ZE609",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "07:00",
+      "arrive": "10:00",
+      "duration": "3시간 0분",
+      "duration_min": 180,
+      "price": null,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-ZE605-0715",
+      "airline": "이스타항공",
+      "airline_code": "ZE",
+      "is_lcc": true,
+      "flight_no": "ZE605",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "07:15",
+      "arrive": "10:10",
+      "duration": "2시간 55분",
+      "duration_min": 175,
+      "price": null,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-ZE601-0840",
+      "airline": "이스타항공",
+      "airline_code": "ZE",
+      "is_lcc": true,
+      "flight_no": "ZE601",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "08:40",
+      "arrive": "10:55",
+      "duration": "2시간 15분",
+      "duration_min": 135,
+      "price": null,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
       "id": "ow-out-KE2107-0840",
       "airline": "대한항공",
       "airline_code": "KE",
@@ -774,7 +774,7 @@
       "arrive": "10:20",
       "duration": "2시간 5분",
       "duration_min": 125,
-      "price": 408600,
+      "price": 408500,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -789,7 +789,7 @@
       "arrive": "09:45",
       "duration": "2시간 0분",
       "duration_min": 120,
-      "price": 416100,
+      "price": 416000,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -821,7 +821,7 @@
       "arrive": "20:20",
       "duration": "2시간 50분",
       "duration_min": 170,
-      "price": 210120,
+      "price": 208467,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -836,7 +836,7 @@
       "arrive": "21:15",
       "duration": "2시간 45분",
       "duration_min": 165,
-      "price": 210120,
+      "price": 208467,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -851,7 +851,7 @@
       "arrive": "21:45",
       "duration": "2시간 50분",
       "duration_min": 170,
-      "price": 268790,
+      "price": 267522,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -866,7 +866,7 @@
       "arrive": "21:30",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 315576,
+      "price": 314087,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -881,7 +881,7 @@
       "arrive": "20:00",
       "duration": "2시간 40분",
       "duration_min": 160,
-      "price": 381821,
+      "price": 338811,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -896,7 +896,7 @@
       "arrive": "22:15",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 381821,
+      "price": 380019,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -911,7 +911,7 @@
       "arrive": "23:25",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 381821,
+      "price": 380019,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -926,7 +926,7 @@
       "arrive": "22:05",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 473074,
+      "price": 470842,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -941,7 +941,7 @@
       "arrive": "22:25",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 473074,
+      "price": 470842,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -956,7 +956,7 @@
       "arrive": "21:15",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 827238,
+      "price": 823335,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -971,7 +971,7 @@
       "arrive": "22:20",
       "duration": "2시간 15분",
       "duration_min": 135,
-      "price": 950868,
+      "price": 946381,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -986,7 +986,7 @@
       "arrive": "18:35",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 983991,
+      "price": 979348,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     }
   ],
@@ -1067,6 +1067,13 @@
       "icn_nrt_rt_min": 435600,
       "gmp_hnd_rt_min": 573800,
       "one_way_combo_min": 405221
+    },
+    {
+      "date": "2026-12-03",
+      "timestamp_kst": "2026-12-03 01:51:29 KST",
+      "icn_nrt_rt_min": 497422,
+      "gmp_hnd_rt_min": 573400,
+      "one_way_combo_min": 438367
     }
   ],
   "errors": []
