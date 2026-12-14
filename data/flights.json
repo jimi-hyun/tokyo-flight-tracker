@@ -9,16 +9,16 @@
     "inbound_tokyo_depart_target_after": "17:00",
     "inbound_tokyo_depart_flex_after": "16:00"
   },
-  "updated_at_kst": "2026-12-14 00:51:47 KST",
+  "updated_at_kst": "2026-12-15 01:24:50 KST",
   "data_source": "serpapi",
   "serpapi_quota": {
     "plan_name": "Free Plan",
     "monthly_limit": 250,
-    "this_month_usage": 137,
-    "remaining_credits": 113,
+    "this_month_usage": 144,
+    "remaining_credits": 106,
     "credits_per_refresh": 6,
-    "remaining_free_refreshes": 18,
-    "remaining_midnight_runs_this_month": 8,
+    "remaining_free_refreshes": 17,
+    "remaining_midnight_runs_this_month": 7,
     "extra_manual_refreshes_safe": 10,
     "plan_renewal_date": "2026-12-22"
   },
@@ -39,7 +39,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 432815,
+      "price": 431477,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -58,7 +58,7 @@
       "in_arrive": "21:45",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 443715,
+      "price": 442377,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -77,121 +77,7 @@
       "in_arrive": "21:45",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 443715,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-7C1181-0715",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1181",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "07:15",
-      "out_arrive": "09:40",
-      "out_duration": "2시간 25분",
-      "out_duration_min": 145,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 450415,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-7C1101-0810",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1101",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "08:10",
-      "out_arrive": "10:35",
-      "out_duration": "2시간 25분",
-      "out_duration_min": 145,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 450415,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-7C1125-0825",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1125",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "08:25",
-      "out_arrive": "10:50",
-      "out_duration": "2시간 25분",
-      "out_duration_min": 145,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 450415,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-7C1187-0835",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1187",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "08:35",
-      "out_arrive": "11:05",
-      "out_duration": "2시간 30분",
-      "out_duration_min": 150,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 450415,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-7C1183-0950",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1183",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "09:50",
-      "out_arrive": "12:15",
-      "out_duration": "2시간 25분",
-      "out_duration_min": 145,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 450415,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-7C1103-1025",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1103",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "10:25",
-      "out_arrive": "12:50",
-      "out_duration": "2시간 25분",
-      "out_duration_min": 145,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 450415,
+      "price": 442377,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -210,7 +96,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 458315,
+      "price": 457177,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -229,7 +115,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 470015,
+      "price": 468677,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -248,7 +134,121 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 476315,
+      "price": 475177,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-7C1181-0715",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1181",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "07:15",
+      "out_arrive": "09:40",
+      "out_duration": "2시간 25분",
+      "out_duration_min": 145,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 484077,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-7C1101-0810",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1101",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "08:10",
+      "out_arrive": "10:35",
+      "out_duration": "2시간 25분",
+      "out_duration_min": 145,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 484077,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-7C1125-0825",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1125",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "08:25",
+      "out_arrive": "10:50",
+      "out_duration": "2시간 25분",
+      "out_duration_min": 145,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 484077,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-7C1187-0835",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1187",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "08:35",
+      "out_arrive": "11:05",
+      "out_duration": "2시간 30분",
+      "out_duration_min": 150,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 484077,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-7C1183-0950",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1183",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "09:50",
+      "out_arrive": "12:15",
+      "out_duration": "2시간 25분",
+      "out_duration_min": 145,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 484077,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-7C1103-1025",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1103",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "10:25",
+      "out_arrive": "12:50",
+      "out_duration": "2시간 25분",
+      "out_duration_min": 145,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 484077,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -267,7 +267,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 527715,
+      "price": 526377,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -286,7 +286,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 557715,
+      "price": 556377,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -305,7 +305,7 @@
       "in_arrive": "20:00",
       "in_duration": "2시간 40분",
       "in_time_estimated": true,
-      "price": 581615,
+      "price": 580277,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -324,7 +324,7 @@
       "in_arrive": "20:00",
       "in_duration": "2시간 40분",
       "in_time_estimated": true,
-      "price": 617615,
+      "price": 616277,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -400,7 +400,7 @@
       "in_arrive": "22:20",
       "in_duration": "2시간 15분",
       "in_time_estimated": true,
-      "price": 572500,
+      "price": 573000,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -419,7 +419,7 @@
       "in_arrive": "22:05",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 658800,
+      "price": 636600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -438,7 +438,7 @@
       "in_arrive": "22:05",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 698800,
+      "price": 674600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -508,96 +508,6 @@
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
-      "id": "ow-out-7C1181-0715",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1181",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "07:15",
-      "arrive": "09:40",
-      "duration": "2시간 25분",
-      "duration_min": 145,
-      "price": 220300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-7C1101-0810",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1101",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "08:10",
-      "arrive": "10:35",
-      "duration": "2시간 25분",
-      "duration_min": 145,
-      "price": 220300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-7C1125-0825",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1125",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "08:25",
-      "arrive": "10:50",
-      "duration": "2시간 25분",
-      "duration_min": 145,
-      "price": 220300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-7C1187-0835",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1187",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "08:35",
-      "arrive": "11:05",
-      "duration": "2시간 30분",
-      "duration_min": 150,
-      "price": 220300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-7C1183-0950",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1183",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "09:50",
-      "arrive": "12:15",
-      "duration": "2시간 25분",
-      "duration_min": 145,
-      "price": 220300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
-      "id": "ow-out-7C1103-1025",
-      "airline": "제주항공",
-      "airline_code": "7C",
-      "is_lcc": true,
-      "flight_no": "7C1103",
-      "origin": "ICN",
-      "destination": "NRT",
-      "depart": "10:25",
-      "arrive": "12:50",
-      "duration": "2시간 25분",
-      "duration_min": 145,
-      "price": 220300,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
-    },
-    {
       "id": "ow-out-LJ211-0730",
       "airline": "진에어",
       "airline_code": "LJ",
@@ -609,7 +519,7 @@
       "arrive": "09:55",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 228200,
+      "price": 228400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -639,7 +549,97 @@
       "arrive": "10:45",
       "duration": "2시간 40분",
       "duration_min": 160,
-      "price": 246200,
+      "price": 246400,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-7C1181-0715",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1181",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "07:15",
+      "arrive": "09:40",
+      "duration": "2시간 25분",
+      "duration_min": 145,
+      "price": 255300,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-7C1101-0810",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1101",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "08:10",
+      "arrive": "10:35",
+      "duration": "2시간 25분",
+      "duration_min": 145,
+      "price": 255300,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-7C1125-0825",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1125",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "08:25",
+      "arrive": "10:50",
+      "duration": "2시간 25분",
+      "duration_min": 145,
+      "price": 255300,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-7C1187-0835",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1187",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "08:35",
+      "arrive": "11:05",
+      "duration": "2시간 30분",
+      "duration_min": 150,
+      "price": 255300,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-7C1183-0950",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1183",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "09:50",
+      "arrive": "12:15",
+      "duration": "2시간 25분",
+      "duration_min": 145,
+      "price": 255300,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
+    },
+    {
+      "id": "ow-out-7C1103-1025",
+      "airline": "제주항공",
+      "airline_code": "7C",
+      "is_lcc": true,
+      "flight_no": "7C1103",
+      "origin": "ICN",
+      "destination": "NRT",
+      "depart": "10:25",
+      "arrive": "12:50",
+      "duration": "2시간 25분",
+      "duration_min": 145,
+      "price": 255300,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -774,7 +774,7 @@
       "arrive": "10:20",
       "duration": "2시간 5분",
       "duration_min": 125,
-      "price": 408200,
+      "price": 408500,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -789,7 +789,7 @@
       "arrive": "09:45",
       "duration": "2시간 0분",
       "duration_min": 120,
-      "price": 415800,
+      "price": 416000,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -821,7 +821,7 @@
       "arrive": "21:45",
       "duration": "2시간 50분",
       "duration_min": 170,
-      "price": 230116,
+      "price": 228582,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -836,7 +836,7 @@
       "arrive": "20:00",
       "duration": "2시간 40분",
       "duration_min": 160,
-      "price": 379493,
+      "price": 376964,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -851,7 +851,7 @@
       "arrive": "21:30",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 379493,
+      "price": 376964,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -866,7 +866,7 @@
       "arrive": "22:15",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 379493,
+      "price": 376964,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -881,7 +881,7 @@
       "arrive": "23:25",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 379493,
+      "price": 376964,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -926,7 +926,7 @@
       "arrive": "22:05",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 470190,
+      "price": 467056,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -941,7 +941,7 @@
       "arrive": "22:25",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 470190,
+      "price": 467056,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -956,7 +956,7 @@
       "arrive": "21:15",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 822194,
+      "price": 816714,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -971,7 +971,7 @@
       "arrive": "22:20",
       "duration": "2시간 15분",
       "duration_min": 135,
-      "price": 945070,
+      "price": 938771,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -986,7 +986,7 @@
       "arrive": "18:35",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 977990,
+      "price": 971472,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     }
   ],
@@ -1151,6 +1151,13 @@
       "icn_nrt_rt_min": 432815,
       "gmp_hnd_rt_min": 572500,
       "one_way_combo_min": 432816
+    },
+    {
+      "date": "2026-12-15",
+      "timestamp_kst": "2026-12-15 01:24:50 KST",
+      "icn_nrt_rt_min": 431477,
+      "gmp_hnd_rt_min": 573000,
+      "one_way_combo_min": 431282
     }
   ],
   "errors": []
