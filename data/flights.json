@@ -9,16 +9,16 @@
     "inbound_tokyo_depart_target_after": "17:00",
     "inbound_tokyo_depart_flex_after": "16:00"
   },
-  "updated_at_kst": "2026-12-21 00:25:14 KST",
+  "updated_at_kst": "2026-12-22 00:33:06 KST",
   "data_source": "serpapi",
   "serpapi_quota": {
     "plan_name": "Free Plan",
     "monthly_limit": 250,
-    "this_month_usage": 179,
-    "remaining_credits": 71,
+    "this_month_usage": 185,
+    "remaining_credits": 65,
     "credits_per_refresh": 6,
-    "remaining_free_refreshes": 11,
-    "remaining_midnight_runs_this_month": 1,
+    "remaining_free_refreshes": 10,
+    "remaining_midnight_runs_this_month": 0,
     "extra_manual_refreshes_safe": 10,
     "plan_renewal_date": "2026-12-22"
   },
@@ -39,7 +39,7 @@
       "in_arrive": "20:20",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 431900,
+      "price": 430600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -58,26 +58,7 @@
       "in_arrive": "20:20",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 431900,
-      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
-    },
-    {
-      "id": "rt-YP731-0845",
-      "airline": "에어프레미아",
-      "airline_code": "YP",
-      "is_lcc": true,
-      "flight_no": "YP731",
-      "origin": "ICN",
-      "destination": "NRT",
-      "out_depart": "08:45",
-      "out_arrive": "11:20",
-      "out_duration": "2시간 35분",
-      "out_duration_min": 155,
-      "in_depart": "17:00+",
-      "in_arrive": "-",
-      "in_duration": "약 2시간 30분",
-      "in_time_estimated": true,
-      "price": 452647,
+      "price": 440000,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -96,7 +77,26 @@
       "in_arrive": "20:20",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 460300,
+      "price": 458800,
+      "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "id": "rt-YP731-0845",
+      "airline": "에어프레미아",
+      "airline_code": "YP",
+      "is_lcc": true,
+      "flight_no": "YP731",
+      "origin": "ICN",
+      "destination": "NRT",
+      "out_depart": "08:45",
+      "out_arrive": "11:20",
+      "out_duration": "2시간 35분",
+      "out_duration_min": 155,
+      "in_depart": "17:00+",
+      "in_arrive": "-",
+      "in_duration": "약 2시간 30분",
+      "in_time_estimated": true,
+      "price": 460226,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -115,7 +115,7 @@
       "in_arrive": "21:45",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 462947,
+      "price": 470026,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -134,7 +134,7 @@
       "in_arrive": "20:55",
       "in_duration": "2시간 30분",
       "in_time_estimated": true,
-      "price": 478747,
+      "price": 484800,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -153,7 +153,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 479247,
+      "price": 486326,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -172,7 +172,7 @@
       "in_arrive": "21:45",
       "in_duration": "2시간 50분",
       "in_time_estimated": true,
-      "price": 482947,
+      "price": 490026,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -191,7 +191,7 @@
       "in_arrive": "20:55",
       "in_duration": "2시간 30분",
       "in_time_estimated": true,
-      "price": 496747,
+      "price": 499800,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -210,7 +210,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 506147,
+      "price": 512826,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -229,7 +229,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 506147,
+      "price": 512826,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -248,7 +248,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 506147,
+      "price": 512826,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -267,7 +267,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 506147,
+      "price": 512826,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -286,7 +286,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 506147,
+      "price": 512826,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -305,7 +305,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 506147,
+      "price": 512826,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -324,7 +324,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 546947,
+      "price": 554026,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -343,7 +343,7 @@
       "in_arrive": "-",
       "in_duration": "약 2시간 30분",
       "in_time_estimated": true,
-      "price": 576947,
+      "price": 584026,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -362,7 +362,7 @@
       "in_arrive": "20:00",
       "in_duration": "2시간 40분",
       "in_time_estimated": true,
-      "price": 600847,
+      "price": 607926,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -381,7 +381,7 @@
       "in_arrive": "20:00",
       "in_duration": "2시간 40분",
       "in_time_estimated": true,
-      "price": 636847,
+      "price": 672821,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNOUlRyBwgBEgNJQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -400,7 +400,7 @@
       "in_arrive": "22:20",
       "in_duration": "2시간 15분",
       "in_time_estimated": true,
-      "price": 575600,
+      "price": 575100,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -419,7 +419,7 @@
       "in_arrive": "22:25",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 634600,
+      "price": 634500,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -438,7 +438,7 @@
       "in_arrive": "22:25",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 674600,
+      "price": 674500,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
@@ -457,7 +457,7 @@
       "in_arrive": "21:15",
       "in_duration": "2시간 20분",
       "in_time_estimated": true,
-      "price": 742100,
+      "price": 741600,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EGiQSCjIwMjctMDMtMjkoAEAQSBdqBwgBEgNITkRyBwgBEgNHTVBAAUgBcAGYAQE&tfu=EgIIAQ"
     }
   ],
@@ -474,7 +474,7 @@
       "arrive": "10:00",
       "duration": "3시간 0분",
       "duration_min": 180,
-      "price": 187060,
+      "price": 185604,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -489,7 +489,7 @@
       "arrive": "10:10",
       "duration": "2시간 55분",
       "duration_min": 175,
-      "price": 192220,
+      "price": 199550,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -504,7 +504,7 @@
       "arrive": "11:20",
       "duration": "2시간 35분",
       "duration_min": 155,
-      "price": 203300,
+      "price": 203800,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -534,7 +534,7 @@
       "arrive": "10:55",
       "duration": "2시간 15분",
       "duration_min": 135,
-      "price": 218573,
+      "price": 216882,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -549,7 +549,7 @@
       "arrive": "09:55",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 229400,
+      "price": 229200,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -594,7 +594,7 @@
       "arrive": "10:45",
       "duration": "2시간 40분",
       "duration_min": 160,
-      "price": 247400,
+      "price": 247200,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -609,7 +609,7 @@
       "arrive": "09:40",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256800,
+      "price": 256400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -624,7 +624,7 @@
       "arrive": "10:35",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256800,
+      "price": 256400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -639,7 +639,7 @@
       "arrive": "10:50",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256800,
+      "price": 256400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -654,7 +654,7 @@
       "arrive": "11:05",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 256800,
+      "price": 256400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -669,7 +669,7 @@
       "arrive": "12:15",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256800,
+      "price": 256400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -684,7 +684,7 @@
       "arrive": "12:50",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 256800,
+      "price": 256400,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDSUNOcgcIARIDTlJUQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -774,7 +774,7 @@
       "arrive": "10:20",
       "duration": "2시간 5분",
       "duration_min": 125,
-      "price": 409300,
+      "price": 409100,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -789,7 +789,7 @@
       "arrive": "09:45",
       "duration": "2시간 0분",
       "duration_min": 120,
-      "price": 417000,
+      "price": 416800,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI3KABAAEgLagcIARIDR01QcgcIARIDSE5EQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -821,7 +821,7 @@
       "arrive": "20:20",
       "duration": "2시간 50분",
       "duration_min": 170,
-      "price": 218106,
+      "price": 220556,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -836,7 +836,7 @@
       "arrive": "21:15",
       "duration": "2시간 45분",
       "duration_min": 165,
-      "price": 218480,
+      "price": 220599,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -851,7 +851,7 @@
       "arrive": "21:45",
       "duration": "2시간 50분",
       "duration_min": 170,
-      "price": 249347,
+      "price": 256426,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -866,7 +866,7 @@
       "arrive": "20:55",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 287632,
+      "price": 285321,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -881,7 +881,7 @@
       "arrive": "20:00",
       "duration": "2시간 40분",
       "duration_min": 160,
-      "price": 342145,
+      "price": 339397,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -896,7 +896,7 @@
       "arrive": "21:30",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 383759,
+      "price": 380676,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -911,7 +911,7 @@
       "arrive": "22:15",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 383759,
+      "price": 380676,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -926,7 +926,7 @@
       "arrive": "23:25",
       "duration": "2시간 30분",
       "duration_min": 150,
-      "price": 383759,
+      "price": 380676,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDTlJUcgcIARIDSUNOQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -941,7 +941,7 @@
       "arrive": "22:25",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 383925,
+      "price": 380841,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -956,7 +956,7 @@
       "arrive": "22:05",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 475475,
+      "price": 471655,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -971,7 +971,7 @@
       "arrive": "21:15",
       "duration": "2시간 20분",
       "duration_min": 140,
-      "price": 831436,
+      "price": 824757,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -986,7 +986,7 @@
       "arrive": "22:20",
       "duration": "2시간 15분",
       "duration_min": 135,
-      "price": 955693,
+      "price": 948017,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     },
     {
@@ -1001,7 +1001,7 @@
       "arrive": "18:35",
       "duration": "2시간 25분",
       "duration_min": 145,
-      "price": 988984,
+      "price": 981040,
       "url": "https://www.google.com/travel/flights?hl=ko&gl=kr&curr=KRW&tfs=CBwQAhokEgoyMDI3LTAzLTI5KABAEEgXagcIARIDSE5EcgcIARIDR01QQAFIAXABmAEC&tfu=EgIIAQ"
     }
   ],
@@ -1215,6 +1215,13 @@
       "icn_nrt_rt_min": 431900,
       "gmp_hnd_rt_min": 575600,
       "one_way_combo_min": 405166
+    },
+    {
+      "date": "2026-12-22",
+      "timestamp_kst": "2026-12-22 00:33:06 KST",
+      "icn_nrt_rt_min": 430600,
+      "gmp_hnd_rt_min": 575100,
+      "one_way_combo_min": 406160
     }
   ],
   "errors": []
